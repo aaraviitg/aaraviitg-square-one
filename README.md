@@ -1,7 +1,7 @@
 # Square One — Task 1: Chess Player Rating (Elo) Prediction
 
-- **Name:** [Aarav Agarwal]
-- **Roll Number:** [260101003]
+- **Name:** Aarav Agarwal
+- **Roll Number:** 260101003
 
 ## Overview
 This repository contains my solution for **Task 1 (Chess Player Rating Prediction)** of the IITG.ai Square One recruitment challenge.
